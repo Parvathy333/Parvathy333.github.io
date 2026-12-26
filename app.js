@@ -235,7 +235,7 @@
   const contactGrid = document.getElementById("contactGrid");
   [
     { label: "Email", text: data.profile.email, href: `mailto:${data.profile.email}` },
-    { label: "Phone", text: data.profile.phone, href: `tel:${data.profile.phone.replace(/\s+/g, "")}` },
+    { label: "Location", text: data.profile.location, href: "#contact" },
     { label: "LinkedIn", text: "linkedin.com/in/parvathy-unnikrishnan-020a75279", href: data.profile.linkedin },
     { label: "GitHub", text: "github.com/Parvathy333", href: data.profile.github },
   ].forEach((c) => {

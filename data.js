@@ -11,7 +11,6 @@ window.PORTFOLIO_DATA = {
     metaLine: "Integrated MCA · Ernakulam, Kerala",
     lead: "I'm a software development and AI student at Amrita Vishwa Vidyapeetham, Kochi. Most of what I build sits at the intersection of backend APIs, Retrieval-Augmented Generation, multi-agent systems, and lightweight native tools.",
     email: "parvathyunnikrishnan1234@gmail.com",
-    phone: "+91-9495508218",
     location: "Ernakulam, Kerala",
     github: "https://github.com/Parvathy333",
     linkedin: "https://www.linkedin.com/in/parvathy-unnikrishnan-020a75279/",
