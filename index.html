@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Parvathy Unnikrishnan — Integrated MCA &amp; Software Developer</title>
+  <meta
+    name="description"
+    content="Portfolio of Parvathy Unnikrishnan — Integrated MCA student at Amrita Vishwa Vidyapeetham, Kochi. Software development, backend APIs, RAG pipelines, and AI systems."
+  />
+  <meta property="og:title" content="Parvathy Unnikrishnan" />
+  <meta
+    property="og:description"
+    content="Integrated MCA student at Amrita Vishwa Vidyapeetham, Kochi. Backend systems, AI/RAG applications, and full-stack software."
+  />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-monogram" aria-hidden="true">PU</span>
+        <span class="brand-text">Parvathy Unnikrishnan</span>
+      </a>
+
+      <nav class="site-nav" id="siteNav" aria-label="Primary">
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-controls">
+        <button
+          type="button"
+          class="theme-btn"
+          id="themeToggle"
+          aria-label="Toggle dark mode"
+          title="Switch theme"
+        >
+          Dark
+        </button>
+        <button
+          type="button"
+          class="menu-btn"
+          id="menuToggle"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+          aria-controls="siteNav"
+        >
+          Menu
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero container" aria-label="Introduction">
+      <div class="hero-grid">
+        <div class="hero-left">
+          <p class="hero-kicker" id="introMeta"></p>
+          <h1 class="hero-title">
+            Parvathy<br />
+            <span class="hero-title-italic">Unnikrishnan</span>
+          </h1>
+          <p class="hero-lead" id="introLead"></p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">See my work</a>
+            <a href="#contact" class="btn btn-outline">Get in touch</a>
+          </div>
+
+          <div class="hero-links" id="introLinks"></div>
+        </div>
+
+        <aside class="snapshot-card" aria-label="At a glance">
+          <div class="snapshot-head">
+            <span class="snapshot-label">Snapshot</span>
+            <span class="snapshot-year">2026</span>
+          </div>
+          <dl class="snapshot-list" id="snapshotList"></dl>
+          <div class="snapshot-foot">
+            <a href="#experience" class="snapshot-link">Experience &amp; Education ↓</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section section-tinted" id="experience">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-num">01</span>
+          <div>
+            <h2 class="section-title">Experience</h2>
+            <p class="section-sub">Hands-on industry research and model fine-tuning.</p>
+          </div>
+        </div>
+
+        <div id="experienceList" class="exp-stack"></div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-num">02</span>
+          <div>
+            <h2 class="section-title">Selected Projects</h2>
+            <p class="section-sub">Industry-guided, academic, and personal engineering builds.</p>
+          </div>
+        </div>
+
+        <div id="featuredList" class="featured-stack"></div>
+
+        <!-- Archive -->
+        <div class="archive-wrap">
+          <div class="archive-head">
+            <div>
+              <h3 class="archive-title">More Projects</h3>
+              <p class="archive-sub">Smaller web apps, experiments, and utilities on GitHub.</p>
+            </div>
+            <div class="filter-tabs" role="tablist" aria-label="Filter projects" id="filterBar">
+              <button type="button" class="tab active" data-filter="all" role="tab" aria-selected="true">All</button>
+              <button type="button" class="tab" data-filter="ai" role="tab" aria-selected="false">AI &amp; Systems</button>
+              <button type="button" class="tab" data-filter="fullstack" role="tab" aria-selected="false">Full-Stack</button>
+              <button type="button" class="tab" data-filter="frontend" role="tab" aria-selected="false">Frontend</button>
+            </div>
+          </div>
+
+          <div class="archive-grid" id="archiveList"></div>
+
+          <div class="upcoming-strip" id="upcomingNote"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section section-tinted" id="skills">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-num">03</span>
+          <div>
+            <h2 class="section-title">Technical Skills</h2>
+            <p class="section-sub">Languages, frameworks, databases, and tools I work with.</p>
+          </div>
+        </div>
+
+        <div class="skills-grid" id="skillsList"></div>
+      </div>
+    </section>
+
+    <!-- Education & Activities -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-num">04</span>
+          <div>
+            <h2 class="section-title">Education &amp; Background</h2>
+            <p class="section-sub">Academic foundation, exhibitions, certifications, and languages.</p>
+          </div>
+        </div>
+
+        <div class="edu-layout">
+          <div class="edu-col">
+            <h3 class="col-heading">Education</h3>
+            <div class="edu-timeline" id="educationList"></div>
+          </div>
+
+          <div class="edu-col-side">
+            <div class="panel-card">
+              <h3 class="panel-heading">Activities</h3>
+              <ul class="clean-list" id="activitiesList"></ul>
+            </div>
+
+            <div class="panel-card">
+              <h3 class="panel-heading">Certifications <span class="muted-small">(Forage Simulations)</span></h3>
+              <ul class="clean-list" id="certsList"></ul>
+            </div>
+
+            <div class="panel-card">
+              <div class="panel-split">
+                <div>
+                  <h3 class="panel-heading">Languages</h3>
+                  <ul class="clean-list compact" id="languagesList"></ul>
+                </div>
+                <div>
+                  <h3 class="panel-heading">GitHub Orgs</h3>
+                  <ul class="clean-list compact" id="orgList"></ul>
+                </div>
+              </div>
+              <p class="attr-line" id="attributesLine"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-contact" id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <div class="contact-left">
+            <span class="section-num">05</span>
+            <h2 class="contact-title">Let's talk.</h2>
+            <p class="contact-lead">
+              I'm preparing for software development, backend, and AI engineering interviews.
+              Feel free to email me or connect on LinkedIn or GitHub.
+            </p>
+            <div class="contact-actions">
+              <a class="btn btn-primary" id="mailtoBtn" href="mailto:parvathyunnikrishnan1234@gmail.com">Send an email</a>
+              <button type="button" class="btn btn-outline" id="copyEmailBtn">Copy email address</button>
+            </div>
+          </div>
+
+          <div class="contact-right" id="contactGrid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p id="footerLeft">Parvathy Unnikrishnan — Ernakulam, Kerala</p>
+    <div class="footer-right">
+      <span>Updated December 2026</span>
+      <a href="#top" class="footer-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Project Notes Modal -->
+  <div class="modal-backdrop" id="projectModal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head">
+        <div>
+          <p class="modal-kicker" id="modalKicker"></p>
+          <h3 class="modal-title" id="modalTitle"></h3>
+        </div>
+        <button type="button" class="modal-close" id="modalClose" aria-label="Close">Close</button>
+      </div>
+      <div class="modal-content" id="modalContent"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
