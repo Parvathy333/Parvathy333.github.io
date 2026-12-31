@@ -1,29 +1,13 @@
-/**
- * =========================================================================
- *  PORTFOLIO DATA — Edit ONLY this file to update your portfolio!
- *  Grounded in your resume (Dec 2026) and your GitHub repositories.
- * =========================================================================
- */
-
 window.PORTFOLIO_DATA = {
   profile: {
     name: "Parvathy Unnikrishnan",
     metaLine: "Integrated MCA · Ernakulam, Kerala",
-    lead: "I'm a software development and AI student at Amrita Vishwa Vidyapeetham, Kochi. Most of what I build sits at the intersection of backend APIs, Retrieval-Augmented Generation, multi-agent systems, and lightweight native tools.",
+    lead: "I build backend systems and small native apps. I’m studying for my integrated MCA at Amrita Vishwa Vidyapeetham in Kochi, Kerala.",
     email: "parvathyunnikrishnan1234@gmail.com",
     location: "Ernakulam, Kerala",
     github: "https://github.com/Parvathy333",
     linkedin: "https://www.linkedin.com/in/parvathy-unnikrishnan-020a75279/",
   },
-
-  snapshot: [
-    { label: "Degree", value: "Integrated MCA (2023–28)" },
-    { label: "University", value: "Amrita, Kochi" },
-    { label: "CGPA", value: "9.07 / 10" },
-    { label: "Internship", value: "Debyez Tech (2 mo)" },
-    { label: "Projects", value: "9 public · 2 live" },
-    { label: "Focus", value: "Backend, AI & Systems" },
-  ],
 
   experience: [
     {
@@ -33,36 +17,42 @@ window.PORTFOLIO_DATA = {
       duration: "2 Months",
       tags: ["AI", "LLMs", "S1000D", "Model Fine-Tuning"],
       bullets: [
-        {
-          label: "Aim",
-          text: "Worked on the integration and application of the S1000D specification within software solutions developed for the aerospace and marine industries.",
-        },
-        {
-          label: "Functionality",
-          text: "Explored Artificial Intelligence and Large Language Models for generating and handling S1000D-compliant commands and technical content.",
-        },
-        {
-          label: "Technical Contribution",
-          text: "Worked on fine-tuning an AI model to improve its ability to understand S1000D concepts and generate relevant S1000D-based outputs.",
-        },
-        {
-          label: "",
-          text: "Gained practical exposure to AI model fine-tuning, domain-specific technical documentation, and software development workflows in an industry environment.",
-        },
+        "I worked on software for aerospace and marine technical documentation at Debyez. My focus was S1000D, the standard used to structure that documentation.",
+        "I explored how language models generate S1000D commands and helped fine-tune a model for domain-specific technical content.",
       ],
     },
   ],
 
   featuredProjects: [
     {
+      id: "nyrak",
+      name: "Nyrak — Local inference in Rust",
+      meta: "Personal project · Rust",
+      summary:
+        "A local inference engine that runs language models on a CPU. One Rust binary includes the model loader and an offline web interface.",
+      tags: ["Rust", "GGUF", "SIMD"],
+      repoUrl: "https://github.com/Parvathy333/nyrak",
+      details:
+        "Nyrak reads GGUF v2 and v3 models without external dependencies. Its CPU kernels use AVX2 and FMA on supported machines. The engine also supports speculative decoding.",
+    },
+    {
       id: "eve-system",
       name: "E.V.E. — Execution Versatility Engine",
       meta: "Industry-Guided · 4 Months · Team of 4",
       guide: "Guided by Naico Information Technology Services Pvt. Ltd.",
-      bannerUrl: "https://raw.githubusercontent.com/E-V-E-Engine/eve-system-master/main/assets/eve-master-banner.svg",
       summary:
-        "A hybrid multi-agent AI orchestration platform for distributed task execution, coordinating specialized coding, documentation, and analysis workers through a central master controller.",
-      tags: ["Python", "FastAPI", "React 19", "PostgreSQL", "Docker", "Groq API", "Ollama", "Prometheus", "Grafana"],
+        "A coordinator sends coding, documentation and analysis tasks to workers on different machines. The queue keeps track of unfinished jobs across restarts.",
+      tags: [
+        "Python",
+        "FastAPI",
+        "React 19",
+        "PostgreSQL",
+        "Docker",
+        "Groq API",
+        "Ollama",
+        "Prometheus",
+        "Grafana",
+      ],
       repoUrl: "https://github.com/E-V-E-Engine/eve-system-master",
       secondaryUrl: "https://github.com/E-V-E-Engine/eve-system-worker",
       secondaryLabel: "Worker repo",
@@ -81,13 +71,23 @@ window.PORTFOLIO_DATA = {
     },
     {
       id: "bytlearn",
+      secondaryUrl: "https://github.com/ByteLearn-Team/bytelearn-frontend",
+      secondaryLabel: "Frontend",
       name: "BytLearn — AI NEET Learning Platform",
       meta: "Academic Project · 4 Months · Team of 4",
-      guide: "Biology, Physics & Chemistry · Classes 11 & 12 · 79 NCERT chapters",
-      bannerUrl: "https://raw.githubusercontent.com/ByteLearn-Team/bytelearn-backend/main/assets/bytlearn-backend-banner.svg?v=2",
+      guide:
+        "Biology, Physics & Chemistry · Classes 11 & 12 · 79 NCERT chapters",
       summary:
-        "An NCERT-grounded NEET preparation platform with chapter-wise RAG doubt clarification, summaries, 817 flashcards, AI-generated quizzes, and server-graded NTA (+4 / −1 / 0) mock tests.",
-      tags: ["FastAPI", "PostgreSQL", "pgvector", "RAG", "Groq LLM", "Vercel", "Render"],
+        "A NEET study app that finds relevant passages in NCERT textbooks before answering a question. Students can practise with flashcards and mock exams.",
+      tags: [
+        "FastAPI",
+        "PostgreSQL",
+        "pgvector",
+        "RAG",
+        "Groq LLM",
+        "Vercel",
+        "Render",
+      ],
       repoUrl: "https://github.com/ByteLearn-Team/bytelearn-backend",
       liveUrl: "https://bytelearn-frontend.vercel.app/welcome.html",
       highlights: [
@@ -101,16 +101,15 @@ window.PORTFOLIO_DATA = {
         },
       ],
       details:
-        "Designed to help NEET-UG students study straight from NCERT sources instead of ungrounded LLM hallucinations. All mock tests are graded server-side using the real NTA +4 / −1 / 0 marking scheme.",
+        "The server grades mock tests using the NTA marking scheme. Correct answers earn four points, wrong answers lose one and skipped questions score zero.",
     },
     {
       id: "laila",
       name: "Laila — Native Rust/Win32 AI Companion",
       meta: "Personal Project · Windows 11 x64",
       guide: "Zero external Cargo crates · zero Electron · zero WebView2",
-      bannerUrl: "https://raw.githubusercontent.com/Parvathy333/Laila/main/assets/laila-banner.svg",
       summary:
-        "A lightweight native Windows 11 desktop AI companion written in pure Rust std and Win32 FFI. Ships as a single 543.5 KB binary using ~22 MB idle RAM and 0.00% idle CPU.",
+        "A native Windows companion for chat and voice. It talks directly to Windows APIs and stores API keys using Windows data protection.",
       tags: ["Rust (MSVC)", "Win32 FFI", "WinHTTP", "Windows DPAPI"],
       repoUrl: "https://github.com/Parvathy333/Laila",
       highlights: [
@@ -124,7 +123,7 @@ window.PORTFOLIO_DATA = {
         },
       ],
       details:
-        "Built because most desktop AI companions bundle Chromium and eat 300–800 MB of RAM just to sit idle. Laila talks directly to Win32 APIs from pure Rust standard library code.",
+        "I wanted a desktop companion that could stay open all day. I used Rust and Win32 to keep memory use low without bundling a browser.",
     },
   ],
 
@@ -200,22 +199,46 @@ window.PORTFOLIO_DATA = {
 
   upcomingNote: {
     label: "In progress",
-    lead: "MCA Dissertation & upcoming projects:",
-    text: "This portfolio reflects my current work and will be updated as my dissertation and new builds ship.",
+    text: "I’m working on my MCA dissertation and will share more here as it develops.",
   },
 
   skills: [
     {
       group: "Languages",
-      items: ["Python", "Java", "C", "JavaScript", "Rust", "PHP", "SQL", "HTML", "CSS"],
+      items: [
+        "Python",
+        "Java",
+        "C",
+        "JavaScript",
+        "Rust",
+        "PHP",
+        "SQL",
+        "HTML",
+        "CSS",
+      ],
     },
     {
       group: "Web & Backend",
-      items: ["FastAPI", "React 19", "Node.js", "Express", "Socket.IO", "RESTful APIs", "API Integration"],
+      items: [
+        "FastAPI",
+        "React 19",
+        "Node.js",
+        "Express",
+        "Socket.IO",
+        "RESTful APIs",
+        "API Integration",
+      ],
     },
     {
       group: "Artificial Intelligence",
-      items: ["RAG Pipelines", "LLMs", "Prompt Engineering", "Groq API", "Ollama", "Model Fine-Tuning"],
+      items: [
+        "RAG Pipelines",
+        "LLMs",
+        "Prompt Engineering",
+        "Groq API",
+        "Ollama",
+        "Model Fine-Tuning",
+      ],
     },
     {
       group: "Databases",
@@ -223,7 +246,17 @@ window.PORTFOLIO_DATA = {
     },
     {
       group: "Tools & DevOps",
-      items: ["Git", "GitHub", "Docker", "Nginx", "Prometheus", "Grafana", "Vercel", "Render", "VS Code"],
+      items: [
+        "Git",
+        "GitHub",
+        "Docker",
+        "Nginx",
+        "Prometheus",
+        "Grafana",
+        "Vercel",
+        "Render",
+        "VS Code",
+      ],
     },
     {
       group: "Systems & Native",
@@ -255,7 +288,8 @@ window.PORTFOLIO_DATA = {
   activities: [
     {
       title: "Project Exhibitor — Amrita BIT 10.0 Annual Project Exhibition",
-      detail: "Presented the project and explained its key features to attendees.",
+      detail:
+        "Presented the project and explained its key features to attendees.",
     },
     {
       title: "Documentation Team Member — CS Dept Annual Fest",
@@ -286,5 +320,6 @@ window.PORTFOLIO_DATA = {
     { name: "DocVerificationAI", url: "https://github.com/DocVerificationAI" },
   ],
 
-  attributes: "Teamwork · Communication · Collaboration · Adaptability · Documentation",
+  attributes:
+    "Teamwork · Communication · Collaboration · Adaptability · Documentation",
 };

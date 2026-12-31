@@ -1,260 +1,165 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Parvathy Unnikrishnan — Integrated MCA &amp; Software Developer</title>
-  <meta
-    name="description"
-    content="Portfolio of Parvathy Unnikrishnan — Integrated MCA student at Amrita Vishwa Vidyapeetham, Kochi. Software development, backend APIs, RAG pipelines, and AI systems."
-  />
-  <meta property="og:title" content="Parvathy Unnikrishnan" />
-  <meta
-    property="og:description"
-    content="Integrated MCA student at Amrita Vishwa Vidyapeetham, Kochi. Backend systems, AI/RAG applications, and full-stack software."
-  />
-  <meta property="og:type" content="website" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap"
-    rel="stylesheet"
-  />
-  <link rel="stylesheet" href="styles.css" />
-</head>
-<body>
-  <header class="site-header" id="top">
-    <div class="container nav-inner">
-      <a href="#top" class="brand">
-        <span class="brand-monogram" aria-hidden="true">PU</span>
-        <span class="brand-text">Parvathy Unnikrishnan</span>
-      </a>
-
-      <nav class="site-nav" id="siteNav" aria-label="Primary">
-        <a href="#experience">Experience</a>
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
-        <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
-      </nav>
-
-      <div class="nav-controls">
-        <button
-          type="button"
-          class="theme-btn"
-          id="themeToggle"
-          aria-label="Toggle dark mode"
-          title="Switch theme"
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Parvathy Unnikrishnan — Software Developer</title>
+    <meta
+      name="description"
+      content="Parvathy Unnikrishnan, a software developer and MCA student in Kerala. Projects in Rust, distributed systems and applied AI."
+    />
+    <meta
+      property="og:title"
+      content="Parvathy Unnikrishnan — Software Developer"
+    />
+    <meta
+      property="og:description"
+      content="Selected work in local AI, backend engineering and native Windows software."
+    />
+    <meta
+      property="og:image"
+      content="https://parvathy333.github.io/assets/computer.webp"
+    />
+    <link rel="icon" href="assets/mark.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script>
+      try {
+        document.documentElement.dataset.theme =
+          localStorage.getItem("portfolio-theme-v3") || "light";
+      } catch {}
+    </script>
+    <script defer src="data.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="#top"
+          ><img src="assets/mark.svg" alt="" width="34" height="34" />Parvathy
+          U.</a
         >
-          Dark
+        <nav id="nav" aria-label="Main">
+          <a href="#projects">Work</a><a href="#experience">Experience</a
+          ><a href="#skills">Skills</a><a href="#education">Education</a
+          ><a href="#contact">Contact</a>
+        </nav>
+        <button id="theme" aria-label="Dark mode" aria-pressed="false">
+          <svg
+            width="21"
+            height="21"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+            aria-hidden="true"
+          >
+            <path d="M21 14A9.2 9.2 0 0 1 10 3a9.2 9.2 0 1 0 11 11Z" />
+            <g>
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 1v4m0 14v4M1 12h4m14 0h4M4 4l3 3m10 10 3 3M4 20l3-3M17 7l3-3"
+              />
+            </g>
+          </svg>
         </button>
-        <button
-          type="button"
-          class="menu-btn"
-          id="menuToggle"
-          aria-label="Toggle menu"
-          aria-expanded="false"
-          aria-controls="siteNav"
-        >
+        <button id="menu" aria-controls="nav" aria-expanded="false">
           Menu
         </button>
       </div>
-    </div>
-  </header>
-
-  <main>
-    <!-- Hero -->
-    <section class="hero container" aria-label="Introduction">
-      <div class="hero-grid">
-        <div class="hero-left">
-          <p class="hero-kicker" id="introMeta"></p>
-          <h1 class="hero-title">
-            Parvathy<br />
-            <span class="hero-title-italic">Unnikrishnan</span>
-          </h1>
-          <p class="hero-lead" id="introLead"></p>
-
-          <div class="hero-actions">
-            <a href="#projects" class="btn btn-primary">See my work</a>
-            <a href="#contact" class="btn btn-outline">Get in touch</a>
-          </div>
-
-          <div class="hero-links" id="introLinks"></div>
-        </div>
-
-        <aside class="snapshot-card" aria-label="At a glance">
-          <div class="snapshot-head">
-            <span class="snapshot-label">Snapshot</span>
-            <span class="snapshot-year">2026</span>
-          </div>
-          <dl class="snapshot-list" id="snapshotList"></dl>
-          <div class="snapshot-foot">
-            <a href="#experience" class="snapshot-link">Experience &amp; Education ↓</a>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <!-- Experience -->
-    <section class="section section-tinted" id="experience">
-      <div class="container">
-        <div class="section-head">
-          <span class="section-num">01</span>
-          <div>
-            <h2 class="section-title">Experience</h2>
-            <p class="section-sub">Hands-on industry research and model fine-tuning.</p>
+    </header>
+    <main id="main" class="wrap">
+      <section class="hero">
+        <div class="intro">
+          <div class="eyebrow">Software developer</div>
+          <h1>Parvathy<br /><em>Unnikrishnan</em><span>.</span></h1>
+          <p id="lead">
+            I build backend systems and small native apps. I’m studying for my
+            integrated MCA at Amrita Vishwa Vidyapeetham in Kochi, Kerala.
+          </p>
+          <div class="actions">
+            <a href="#projects" class="primary">View work <span>↓</span></a
+            ><a href="#contact" class="underline">Get in touch</a>
           </div>
         </div>
-
-        <div id="experienceList" class="exp-stack"></div>
-      </div>
-    </section>
-
-    <!-- Projects -->
-    <section class="section" id="projects">
-      <div class="container">
-        <div class="section-head">
-          <span class="section-num">02</span>
-          <div>
-            <h2 class="section-title">Selected Projects</h2>
-            <p class="section-sub">Industry-guided, academic, and personal engineering builds.</p>
-          </div>
+        <img
+          class="computer"
+          src="assets/computer.webp"
+          width="1448"
+          height="1086"
+          fetchpriority="high"
+          alt="Illustration of a smiling vintage computer, floppy disk and potted plant"
+        />
+      </section>
+      <section id="projects">
+        <div class="heading">
+          <h2>Selected work</h2>
+          <a class="external" data-link="github">All on GitHub</a>
         </div>
-
-        <div id="featuredList" class="featured-stack"></div>
-
-        <!-- Archive -->
-        <div class="archive-wrap">
-          <div class="archive-head">
-            <div>
-              <h3 class="archive-title">More Projects</h3>
-              <p class="archive-sub">Smaller web apps, experiments, and utilities on GitHub.</p>
-            </div>
-            <div class="filter-tabs" role="tablist" aria-label="Filter projects" id="filterBar">
-              <button type="button" class="tab active" data-filter="all" role="tab" aria-selected="true">All</button>
-              <button type="button" class="tab" data-filter="ai" role="tab" aria-selected="false">AI &amp; Systems</button>
-              <button type="button" class="tab" data-filter="fullstack" role="tab" aria-selected="false">Full-Stack</button>
-              <button type="button" class="tab" data-filter="frontend" role="tab" aria-selected="false">Frontend</button>
+        <div id="featured"></div>
+        <div class="archive">
+          <div class="heading">
+            <h3>More projects</h3>
+            <div id="filters" role="group" aria-label="Filter more projects">
+              <button data-filter="all" aria-pressed="true">All</button>
+              <button data-filter="ai" aria-pressed="false">
+                AI &amp; systems
+              </button>
+              <button data-filter="fullstack" aria-pressed="false">
+                Full stack
+              </button>
+              <button data-filter="frontend" aria-pressed="false">
+                Frontend
+              </button>
             </div>
           </div>
-
-          <div class="archive-grid" id="archiveList"></div>
-
-          <div class="upcoming-strip" id="upcomingNote"></div>
+          <div id="archive" aria-live="polite"></div>
         </div>
-      </div>
-    </section>
-
-    <!-- Skills -->
-    <section class="section section-tinted" id="skills">
-      <div class="container">
-        <div class="section-head">
-          <span class="section-num">03</span>
-          <div>
-            <h2 class="section-title">Technical Skills</h2>
-            <p class="section-sub">Languages, frameworks, databases, and tools I work with.</p>
-          </div>
+      </section>
+      <section class="split" id="experience">
+        <h2>Experience</h2>
+        <div id="jobs"></div>
+      </section>
+      <section class="split" id="skills">
+        <h2>Skills</h2>
+        <div id="tools"></div>
+      </section>
+      <section class="split" id="education">
+        <h2>Education</h2>
+        <div id="study"></div>
+      </section>
+      <section id="contact">
+        <div class="eyebrow">Contact</div>
+        <h2>Get in touch<span>.</span></h2>
+        <p>
+          I’m looking for roles in software development, backend engineering and
+          applied AI.
+        </p>
+        <div class="contact-links">
+          <a class="underline" data-link="email"></a
+          ><button id="copy" aria-live="polite">Copy email</button>
         </div>
-
-        <div class="skills-grid" id="skillsList"></div>
-      </div>
-    </section>
-
-    <!-- Education & Activities -->
-    <section class="section" id="education">
-      <div class="container">
-        <div class="section-head">
-          <span class="section-num">04</span>
-          <div>
-            <h2 class="section-title">Education &amp; Background</h2>
-            <p class="section-sub">Academic foundation, exhibitions, certifications, and languages.</p>
-          </div>
+        <div class="social">
+          <a data-link="github" class="external">GitHub</a
+          ><a data-link="linkedin" class="external">LinkedIn</a>
         </div>
-
-        <div class="edu-layout">
-          <div class="edu-col">
-            <h3 class="col-heading">Education</h3>
-            <div class="edu-timeline" id="educationList"></div>
-          </div>
-
-          <div class="edu-col-side">
-            <div class="panel-card">
-              <h3 class="panel-heading">Activities</h3>
-              <ul class="clean-list" id="activitiesList"></ul>
-            </div>
-
-            <div class="panel-card">
-              <h3 class="panel-heading">Certifications <span class="muted-small">(Forage Simulations)</span></h3>
-              <ul class="clean-list" id="certsList"></ul>
-            </div>
-
-            <div class="panel-card">
-              <div class="panel-split">
-                <div>
-                  <h3 class="panel-heading">Languages</h3>
-                  <ul class="clean-list compact" id="languagesList"></ul>
-                </div>
-                <div>
-                  <h3 class="panel-heading">GitHub Orgs</h3>
-                  <ul class="clean-list compact" id="orgList"></ul>
-                </div>
-              </div>
-              <p class="attr-line" id="attributesLine"></p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section class="section section-contact" id="contact">
-      <div class="container">
-        <div class="contact-box">
-          <div class="contact-left">
-            <span class="section-num">05</span>
-            <h2 class="contact-title">Let's talk.</h2>
-            <p class="contact-lead">
-              I'm preparing for software development, backend, and AI engineering interviews.
-              Feel free to email me or connect on LinkedIn or GitHub.
-            </p>
-            <div class="contact-actions">
-              <a class="btn btn-primary" id="mailtoBtn" href="mailto:parvathyunnikrishnan1234@gmail.com">Send an email</a>
-              <button type="button" class="btn btn-outline" id="copyEmailBtn">Copy email address</button>
-            </div>
-          </div>
-
-          <div class="contact-right" id="contactGrid"></div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer container">
-    <p id="footerLeft">Parvathy Unnikrishnan — Ernakulam, Kerala</p>
-    <div class="footer-right">
-      <span>Updated December 2026</span>
-      <a href="#top" class="footer-top">Back to top ↑</a>
-    </div>
-  </footer>
-
-  <!-- Project Notes Modal -->
-  <div class="modal-backdrop" id="projectModal" hidden>
-    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
-      <div class="modal-head">
-        <div>
-          <p class="modal-kicker" id="modalKicker"></p>
-          <h3 class="modal-title" id="modalTitle"></h3>
-        </div>
-        <button type="button" class="modal-close" id="modalClose" aria-label="Close">Close</button>
-      </div>
-      <div class="modal-content" id="modalContent"></div>
-    </div>
-  </div>
-
-  <div class="toast" id="toast" role="status" aria-live="polite"></div>
-
-  <script src="data.js"></script>
-  <script src="app.js"></script>
-</body>
+      </section>
+    </main>
+    <footer class="wrap">
+      <span>Parvathy Unnikrishnan · Ernakulam, Kerala</span
+      ><a href="#top">Back to top ↑</a>
+    </footer>
+    <dialog aria-labelledby="project-title">
+      <form method="dialog">
+        <button aria-label="Close project" autofocus>×</button>
+      </form>
+      <div id="notes"></div>
+    </dialog>
+  </body>
 </html>
