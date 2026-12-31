@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 268">
+ <defs>
+ <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".85" fill="#161615" opacity=".18"/></pattern>
+ <pattern id="lines" patternUnits="userSpaceOnUse" width="5" height="5"><path d="M0 5L5 0" stroke="#232322" stroke-width=".9"/></pattern>
+ <g id="star"><path fill="#24231f" stroke="none" d="M0-15Q1-1 12 0Q1 1 0 15Q-1 1-12 0Q-1-1 0-15"/></g>
+ </defs>
+ <path fill="#bccfdb" d="M0 0h560v268H0z"/>
+ <path fill="url(#dots)" d="M0 0h560v268H0z"/>
+ <g stroke="#24231f" stroke-width="2.5" fill="#fff9e9" stroke-linejoin="round" stroke-linecap="round">
+ <g stroke-dasharray="6 6" fill="none"><path d="M95 133L280 34L465 133L280 231Z"/></g>
+ <g fill="none" stroke-width="4"><path d="M148 107L406 178M148 178L406 107M280 67V200"/></g>
+ <defs><g id="block"><path d="M-40-10L0-30L40-10V14L0 34L-40 14Z"/>
+ <path fill="url(#lines)" d="M0 10L40-10V14L0 34Z"/>
+ <path fill="#729ac9" d="M-40-10L0-30L40-10L0 10Z"/>
+ <path d="M-32 3l17 8"/></g></defs>
+ <use href="#block" x="280" y="55"/><use href="#block" x="147" y="91"/><use href="#block" x="413" y="91"/>
+ <use href="#block" x="147" y="174"/><use href="#block" x="413" y="174"/>
+ <use href="#block" x="280" y="209"/>
+ <g transform="translate(280 130) scale(1.5)"><use href="#block"/><path d="M-17-10L0-19L17-10L0-1Z" fill="#252320"/></g>
+ <use href="#star" x="80" y="77"/><use href="#star" x="477" y="194"/></g>
+ </svg>
