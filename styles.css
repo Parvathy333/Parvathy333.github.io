@@ -2,22 +2,22 @@
   box-sizing: border-box;
 }
 :root {
-  --bg: #faf7ef;
-  --ink: #211f1b;
-  --sub: #554f46;
-  --line: #cec8bb;
-  --accent: #e94f16;
-  --link: #ac370d;
+  --bg: #f7f8f3;
+  --ink: #142321;
+  --sub: #425452;
+  --line: #c6d1ca;
+  --accent: #008679;
+  --link: #006960;
   --serif: "Instrument Serif", "Times New Roman", serif;
   color-scheme: light;
 }
 :root[data-theme="dark"] {
-  --bg: #1e1e1c;
-  --ink: #fff8eb;
-  --sub: #c8c1b6;
-  --line: #48443d;
-  --accent: #ff814c;
-  --link: #ff996f;
+  --bg: #121c1c;
+  --ink: #eff7f4;
+  --sub: #b9cdc8;
+  --line: #384948;
+  --accent: #56dfc3;
+  --link: #7fead2;
   color-scheme: dark;
 }
 body {
@@ -56,8 +56,8 @@ summary:hover {
   outline-offset: 4px;
 }
 ::selection {
-  background: #ffcb9c;
-  color: #15130f;
+  background: #9fedd9;
+  color: #0d211e;
 }
 .skip {
   position: fixed;
@@ -189,6 +189,7 @@ p {
   width: 96%;
   height: auto;
   justify-self: end;
+  filter: hue-rotate(162deg) saturate(0.8);
   transform: rotate(2deg);
 }
 .actions {
@@ -440,7 +441,7 @@ dialog {
   border-radius: 14px;
 }
 dialog::backdrop {
-  background: #121009a8;
+  background: #0e2323a8;
 }
 dialog form {
   float: right;
@@ -583,10 +584,10 @@ body:has(dialog[open]) {
     scroll-behavior: smooth;
   }
   .brand img {
-    transition: transform 0.3s;
+    transition: transform 0.55s cubic-bezier(0.22, 0.72, 0.26, 1);
   }
-  .brand:hover img {
-    transform: rotate(45deg);
+  .brand:is(:hover, :focus-visible) img {
+    transform: rotate(360deg);
   }
   a,
   button {
